@@ -2,6 +2,8 @@
 
 Интерактивная веб-игра для изучения русской азбуки Морзе (8–10 лет).
 
+**Играть:** [https://sergjey.github.io/morze/](https://sergjey.github.io/morze/)
+
 ## Возможности
 
 - 12 уровней с постепенным усложнением
@@ -22,10 +24,12 @@ npm run dev
 npm run build
 ```
 
-## Публикация на GitHub Pages
+## Обновить сайт на GitHub Pages
 
-1. Создайте репозиторий `morze` на GitHub
-2. В Settings → Pages выберите Source: **GitHub Actions**
-3. Push в ветку `main` — сайт появится на `https://<username>.github.io/morze/`
+```bash
+npm run deploy
+```
 
-`base` в `vite.config.ts` уже настроен как `/morze/`.
+Сайт публикуется из ветки `gh-pages` в репозиторий [Sergjey/morze](https://github.com/Sergjey/morze).
+
+`base` в `vite.config.ts` настроен как `/morze/`.
